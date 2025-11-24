@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Muhammad Rayyan Zabi — Portfolio</title>
+  <meta name="description" content="Muhammad Rayyan Zabi — Computer Science student focused on AI/ML & Data Science. Portfolio: projects, skills, and contact." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg: #ffffff;
+      --text: #0b1a2b;
+      --muted: #64748b;
+      --accent: #052524; /* deep teal */
+      --card: #f8fafb;
+      --glass: rgba(8, 25, 44, 0.04);
+      --radius: 12px;
+      --maxw: 980px;
+      --shadow: 0 6px 20px rgba(2,6,23,0.06);
+      font-synthesis: none;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      background:var(--bg);
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+      padding:32px 20px;
+      display:flex;
+      justify-content:center;
+    }
+    .site{width:100%;max-width:var(--maxw)}
+
+    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px}
+    .logo{display:flex;align-items:center;gap:12px}
+    .mark{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#0b9aa8);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;box-shadow:var(--shadow)}
+    nav{display:flex;gap:18px;align-items:center}
+    nav a{color:var(--muted);text-decoration:none;font-weight:600;font-size:14px}
+    nav a.primary{background:var(--accent);color:white;padding:10px 14px;border-radius:10px}
+
+    .hero{display:grid;grid-template-columns:1fr 320px;gap:28px;align-items:center;margin-bottom:28px}
+    .hero-card{background:linear-gradient(180deg,rgba(15,107,106,0.03),transparent);padding:28px;border-radius:var(--radius);box-shadow:var(--shadow)}
+    h1{margin:0;font-size:28px}
+    .title{color:var(--muted);margin-top:6px;margin-bottom:16px}
+    .pitch{font-size:15px;color:var(--text);margin-bottom:18px}
+    .cta{display:flex;gap:12px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700}
+    .btn.primary{background:var(--accent);color:white}
+    .btn.ghost{border:1px solid var(--glass);color:var(--accent);background:transparent}
+
+    .profile{display:flex;flex-direction:column;align-items:center;gap:12px;padding:20px;border-radius:12px;background:var(--card)}
+    .avatar{width:160px;height:160px;border-radius:16px;background:linear-gradient(135deg,#e6f7f7,#f4fbfb);display:flex;align-items:center;justify-content:center;font-size:38px;font-weight:800;color:var(--accent);box-shadow:var(--shadow)}
+    .contact-list{width:100%}
+    .contact-list div{display:flex;gap:10px;align-items:center;padding:10px 0;border-top:1px dashed rgba(11,26,43,0.04);font-size:14px;color:var(--muted)}
+
+    /* sections */
+    section{margin-bottom:26px}
+    .grid{display:grid;grid-template-columns:1fr 340px;gap:28px}
+    .card{background:white;border-radius:12px;padding:20px;box-shadow:var(--shadow)}
+    h2{margin:0 0 12px 0;font-size:18px}
+    .muted{color:var(--muted);font-size:14px}
+
+    /* projects */
+    .projects{display:flex;flex-direction:column;gap:12px}
+    .project{display:flex;gap:16px;padding:14px;border-radius:10px;border:1px solid var(--glass);align-items:center}
+    .proj-thumb{width:96px;height:72px;border-radius:8px;background:linear-gradient(135deg,#eef8fb,#f6fcfe);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent)}
+    .proj-meta{flex:1}
+    .tech{font-size:13px;color:var(--muted);margin-top:8px}
+
+    /* skills */
+    .skills{display:flex;flex-direction:column;gap:10px}
+    .skill{display:flex;flex-direction:column;gap:6px}
+    .skill .bar{height:10px;border-radius:999px;background:var(--card);overflow:hidden}
+    .skill .fill{height:100%;border-radius:999px;background:linear-gradient(90deg,var(--accent),#1191c6)}
+
+    /* education */
+    .edu-item{padding:12px 0;border-top:1px dashed rgba(11,26,43,0.04)}
+
+    /* contact */
+    .contact-form{display:flex;flex-direction:column;gap:10px}
+    .input,textarea{width:100%;padding:12px;border-radius:10px;border:1px solid rgba(11,26,43,0.06);font-size:14px}
+    textarea{min-height:120px;resize:vertical}
+
+    footer{margin-top:18px;text-align:center;color:var(--muted);font-size:13px}
+
+    @media(max-width:880px){
+      .hero{grid-template-columns:1fr;}
+      .grid{grid-template-columns:1fr}
+      .profile{flex-direction:row;padding:12px}
+      .avatar{width:96px;height:96px}
+    }
+  </style>
+</head>
+<body>
+  <div class="site">
+    <header>
+      <div class="logo">
+        <div class="mark">RZ</div>
+        <div>
+          <div style="font-weight:700">Muhammad Rayyan Zabi</div>
+          <div class="muted" style="font-size:13px">Computer Science Student — AI / ML • Data Science</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a class="primary" href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-card">
+          <h1>Muhammad Rayyan Zabi</h1>
+          <div class="title">Computer Science Student — Atria Institute of Technology</div>
+          <p class="pitch">I’m a Computer Science student building practical software and machine‑learning solutions that solve real problems. I focus on clean engineering, reproducible results, and creating portfolio projects that demonstrate impact.</p>
+
+          <div class="cta">
+            <a class="btn primary" href="#contact">Hire / Contact</a>
+            <a class="btn ghost" href="resume.pdf" download>Download Resume</a>
+          </div>
+
+          <div style="margin-top:18px;color:var(--muted);font-size:14px">Currently open to internships and collaborative projects in AI/ML and Data Science.</div>
+        </div>
+
+        <aside class="profile">
+          <div class="avatar">MR</div>
+          <div style="width:100%">
+            <div style="font-weight:700">Muhammad Rayyan Zabi</div>
+            <div class="muted" style="font-size:13px">B.E. Computer Science — Class of 2027</div>
+
+            <div class="contact-list" style="margin-top:12px">
+              <div><strong>Email:</strong>&nbsp;<a href="mailto:mdrayyan201@gmail.com">mdrayyan201@gmail.com</a></div>
+              <div><strong>Phone:</strong>&nbsp;<a href="tel:+919945521958">+91 99455 21958</a></div>
+              <div><strong>Location:</strong>&nbsp;Bengaluru, India</div>
+              <div style="padding-top:6px"><strong>Focus:</strong>&nbsp;AI / ML • Data Science • Software Engineering</div>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="grid">
+        <div>
+          <section id="about" class="card">
+            <h2>About</h2>
+            <p class="muted">I’m Rayyan — a third-year Computer Science student at Atria Institute of Technology focused on machine learning, data science and building production-ready software. I enjoy turning datasets into actionable insights and shipping projects that demonstrate measurable results. I’m currently learning advanced ML techniques and working on portfolio projects involving recommendation systems, NLP, and full-stack web apps.</p>
+
+            <h3 style="margin-top:14px;margin-bottom:6px">What I do</h3>
+            <ul style="margin:0 0 0 18px;color:var(--muted)">
+              <li>Design and implement ML models for real-world problems (classification, recommendation, time-series).</li>
+              <li>Build end-to-end web applications to demo ML/AI projects (React + Flask / Node stacks).</li>
+              <li>Create clean, well-documented code and maintain reproducible experiments.</li>
+            </ul>
+          </section>
+
+          <section id="projects" class="card" style="margin-top:16px">
+            <h2>Projects</h2>
+            <div class="projects">
+
+              <div class="project">
+                <div class="proj-thumb">LL</div>
+                <div class="proj-meta">
+                  <div style="font-weight:700">LeftOverLink — UI/UX Ideathon Project</div>
+                  <div class="muted" style="font-size:13px">A design-first web app concept focused on reducing food waste by connecting users with surplus food listings and local charities. I led UI/UX design and implemented the front-end prototype.</div>
+                  <div class="tech">React (prototype) • Figma • HTML/CSS • Firebase (placeholder)</div>
+                </div>
+              </div>
+
+              <div class="project">
+                <div class="proj-thumb">RS</div>
+                <div class="proj-meta">
+                  <div style="font-weight:700">Smart Recommendation — Movie Recommendation System</div>
+                  <div class="muted" style="font-size:13px">Built a collaborative-filtering recommendation pipeline using Python, Pandas and Surprise; deployed a simple demo web UI to show personalized suggestions based on user history.</div>
+                  <div class="tech">Python • Pandas • Surprise • Flask • HTML/CSS</div>
+                </div>
+              </div>
+
+              <div class="project">
+                <div class="proj-thumb">AS</div>
+                <div class="proj-meta">
+                  <div style="font-weight:700">Attendance Assistant — Smart Attendance System</div>
+                  <div class="muted" style="font-size:13px">Prototype using face embeddings + a lightweight classifier to automate attendance logging for classroom settings; included a simple dashboard for reports and analytics.</div>
+                  <div class="tech">Python • OpenCV • face-recognition • SQLite • Streamlit</div>
+                </div>
+              </div>
+
+            </div>
+          </section>
+
+          <section id="skills" class="card" style="margin-top:16px">
+            <h2>Skills</h2>
+            <div class="skills">
+              <div class="skill">
+                <div style="display:flex;justify-content:space-between"><div style="font-weight:600">Python</div><div class="muted">Advanced</div></div>
+                <div class="bar"><div class="fill" style="width:92%"></div></div>
+              </div>
+
+              <div class="skill">
+                <div style="display:flex;justify-content:space-between"><div style="font-weight:600">Machine Learning & Data Science</div><div class="muted">Advanced</div></div>
+                <div class="bar"><div class="fill" style="width:84%"></div></div>
+              </div>
+
+              <div class="skill">
+                <div style="display:flex;justify-content:space-between"><div style="font-weight:600">SQL & Data Wrangling</div><div class="muted">Intermediate</div></div>
+                <div class="bar"><div class="fill" style="width:76%"></div></div>
+              </div>
+
+              <div class="skill">
+                <div style="display:flex;justify-content:space-between"><div style="font-weight:600">Web Development (HTML/CSS/JS)</div><div class="muted">Intermediate</div></div>
+                <div class="bar"><div class="fill" style="width:70%"></div></div>
+              </div>
+
+              <div class="skill">
+                <div style="display:flex;justify-content:space-between"><div style="font-weight:600">Frameworks: Flask • Streamlit • React (basics)</div><div class="muted">Intermediate</div></div>
+                <div class="bar"><div class="fill" style="width:68%"></div></div>
+              </div>
+            </div>
+          </section>
+
+          <section id="certifications" class="card" style="margin-top:16px">
+            <h2>Certifications & Courses</h2>
+            <ul style="margin:0 0 0 18px;color:var(--muted)">
+              <li>Machine Learning — Coursera (recommended placeholder — add actual certificate link)</li>
+              <li>Deep Learning Specialization — DeepLearning.AI (placeholder)</li>
+              <li>Data Science & ML projects — personal portfolio (project-based)</li>
+            </ul>
+          </section>
+        </div>
+
+        <aside>
+          <section class="card">
+            <h2>Education</h2>
+            <div class="edu-item">
+              <div style="font-weight:700">Atria Institute of Technology</div>
+              <div class="muted">B.E. in Computer Science & Engineering — Expected 2027</div>
+              <div style="margin-top:8px;color:var(--muted)">Relevant coursework: AI/ML, Data Science, Database Management Systems, Algorithm Design & Analysis.</div>
+            </div>
+
+            <h2 style="margin-top:18px">Contact</h2>
+            <div class="muted" style="font-size:13px">Reach out for internships, collaborations, or project feedback.</div>
+
+            <div style="margin-top:10px">
+              <div style="font-weight:700">Email</div>
+              <div class="muted">mdrayyan201@gmail.com</div>
+            </div>
+
+            <div style="margin-top:10px">
+              <div style="font-weight:700">Phone</div>
+              <div class="muted">+91 99455 21958</div>
+            </div>
+
+            <div style="margin-top:16px;display:flex;gap:8px">
+              <a class="btn ghost" href="https://github.com/" target="_blank">GitHub</a>
+              <a class="btn ghost" href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
+            </div>
+          </section>
+
+          <section class="card" style="margin-top:16px">
+            <h2>Availability</h2>
+            <p class="muted">Open to internship opportunities and collaborative projects in AI/ML and Data Science. Available for remote or Bengaluru-based roles.</p>
+          </section>
+
+          <section class="card" style="margin-top:16px">
+            <h2>Quick Links</h2>
+            <div style="display:flex;flex-direction:column;gap:8px;margin-top:8px">
+              <a href="#projects" class="muted">Featured projects</a>
+              <a href="resume.pdf" download class="muted">Download resume (placeholder)</a>
+              <a href="#contact" class="muted">Contact me</a>
+            </div>
+          </section>
+        </aside>
+      </section>
+
+      <section id="contact" class="card">
+        <h2>Contact</h2>
+        <div style="display:flex;gap:24px;flex-wrap:wrap">
+          <div style="flex:1;min-width:300px">
+            <form id="contactForm" class="contact-form" onsubmit="return sendMail(event)">
+              <input id="name" class="input" placeholder="Your name" required />
+              <input id="email" class="input" placeholder="Your email" type="email" required />
+              <input id="subject" class="input" placeholder="Subject" />
+              <textarea id="message" placeholder="Message" required></textarea>
+              <div style="display:flex;gap:12px">
+                <button class="btn primary" type="submit">Send message</button>
+                <a class="btn ghost" href="mailto:mdrayyan201@gmail.com">Email directly</a>
+              </div>
+            </form>
+          </div>
+
+          <div style="width:320px;min-width:260px">
+            <div style="font-weight:700">Contact details</div>
+            <div class="muted" style="margin-top:8px">Email: <a href="mailto:mdrayyan201@gmail.com">mdrayyan201@gmail.com</a></div>
+            <div class="muted">Phone: <a href="tel:+919945521958">+91 99455 21958</a></div>
+            <div class="muted" style="margin-top:10px">Location: Bengaluru, India</div>
+
+            <div style="margin-top:14px">
+              <div style="font-weight:700">Want feedback?</div>
+              <div class="muted" style="margin-top:6px">If you'd like I can create a downloadable resume (PDF) and a deploy-ready zip. Tell me which projects you want linked and upload a profile photo to replace the avatar.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      © <span id="year"></span> Muhammad Rayyan Zabi — Built with care • Atria Institute of Technology
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function sendMail(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value;
+      const email = document.getElementById('email').value;
+      const subject = document.getElementById('subject').value || 'Contact from portfolio';
+      const message = document.getElementById('message').value;
+      const body = encodeURIComponent('Name: '+name+'\nEmail: '+email+'\n\n'+message);
+      const mailto = `mailto:mdrayyan201@gmail.com?subject=${encodeURIComponent(subject)}&body=${body}`;
+      window.location.href = mailto;
+      return false;
+    }
+  </script>
+</body>
+</html>
